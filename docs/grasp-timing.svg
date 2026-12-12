@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="424" viewBox="0 0 800 424" role="img" aria-labelledby="title description">
+  <title id="title">Confirm at frame 5, measure at frame 3</title>
+  <desc id="description">Synthetic grasp example. The first close request at frame 1 stops at frame 2. With three consecutive requests required, the sustained run starts at frame 3 and is confirmed at frame 5. The pad starts 32 mm above the target, failing the 25 mm limit. Using the confirmation height of 16 mm would incorrectly pass the same grasp.</desc>
+  <rect width="800" height="424" fill="#fff"/>
+  <g font-family="Arial, Liberation Sans, sans-serif" fill="#152b43">
+    <text x="26" y="44" font-size="30" font-weight="bold">Confirm at frame 5, measure at frame 3</text>
+    <text x="26" y="82" font-size="20">Pad height above target (mm)</text>
+    <text x="772" y="82" font-size="19" text-anchor="end" fill="#465d71">Require 3 close requests in a row</text>
+
+    <!-- x = 140 + 84 * frame, y = 310 - 2 * height_mm -->
+    <path d="M106 110H762 M106 160H377 M520 160H545 M710 160H762 M106 210H377 M520 210H545 M710 210H762 M106 310H762" fill="none" stroke="#d9e2e8" stroke-width="1.5"/>
+    <path d="M106 260H762" fill="none" stroke="#596c80" stroke-width="2" stroke-dasharray="7 6"/>
+    <g font-size="19" text-anchor="end" fill="#465d71">
+      <text x="87" y="117">100</text>
+      <text x="87" y="167">75</text>
+      <text x="87" y="217">50</text>
+      <text x="87" y="267" font-weight="bold">25</text>
+      <text x="87" y="317">0</text>
+    </g>
+    <text x="126" y="250" font-size="20" font-weight="bold">25 mm limit</text>
+
+    <polyline points="140,110 224,150 308,210 392,246 476,268 560,278 644,282 728,282" fill="none" stroke="#234768" stroke-width="4" stroke-linejoin="round"/>
+    <g fill="#234768" stroke="#fff" stroke-width="2.5">
+      <circle cx="140" cy="110" r="6"/>
+      <circle cx="224" cy="150" r="7"/>
+      <circle cx="308" cy="210" r="6"/>
+      <circle cx="476" cy="268" r="6"/>
+      <circle cx="644" cy="282" r="6"/>
+      <circle cx="728" cy="282" r="6"/>
+    </g>
+    <text x="239" y="141" font-size="19" fill="#234768">First request</text>
+    <g fill="#b23c0c">
+      <path d="M392 177V246 M392 259V330" stroke="#b23c0c" stroke-width="2"/>
+      <circle cx="392" cy="246" r="10" stroke="#fff" stroke-width="3"/>
+      <text x="405" y="151" font-size="20" font-weight="bold">Run starts</text>
+      <text x="405" y="187" font-weight="bold" font-size="30">32 mm</text>
+      <text x="405" y="219" font-size="22">Fails</text>
+    </g>
+    <g fill="#007263">
+      <path d="M560 177V278 M560 291V330" stroke="#007263" stroke-width="2"/>
+      <circle cx="560" cy="278" r="10" stroke="#fff" stroke-width="3"/>
+      <text x="573" y="151" font-size="20" font-weight="bold">Confirmed</text>
+      <text x="573" y="187" font-weight="bold" font-size="30">16 mm</text>
+      <text x="573" y="219" font-size="22">Would pass</text>
+    </g>
+
+    <g font-size="20" font-weight="bold" text-anchor="end">
+      <text x="87" y="356">Close</text>
+      <text x="87" y="400">Frame</text>
+    </g>
+    <g fill="#e6edf3">
+      <rect x="106" y="330" width="68" height="38" rx="6"/>
+      <rect x="274" y="330" width="68" height="38" rx="6"/>
+    </g>
+    <g fill="#234768">
+      <rect x="190" y="330" width="68" height="38" rx="6"/>
+      <rect x="358" y="330" width="68" height="38" rx="6" fill="#b23c0c"/>
+      <rect x="442" y="330" width="68" height="38" rx="6"/>
+      <rect x="526" y="330" width="68" height="38" rx="6" fill="#007263"/>
+      <rect x="610" y="330" width="68" height="38" rx="6"/>
+      <rect x="694" y="330" width="68" height="38" rx="6"/>
+    </g>
+    <g text-anchor="middle" font-size="22" font-weight="bold">
+      <g fill="#fff">
+        <text x="140" y="357" fill="#465d71">0</text>
+        <text x="224" y="357">1</text>
+        <text x="308" y="357" fill="#465d71">0</text>
+        <text x="392" y="357">1</text>
+        <text x="476" y="357">1</text>
+        <text x="560" y="357">1</text>
+        <text x="644" y="357">1</text>
+        <text x="728" y="357">1</text>
+      </g>
+      <text x="140" y="401">0</text>
+      <text x="224" y="401">1</text>
+      <text x="308" y="401">2</text>
+      <text x="392" y="401" fill="#b23c0c">3</text>
+      <text x="476" y="401">4</text>
+      <text x="560" y="401" fill="#007263">5</text>
+      <text x="644" y="401">6</text>
+      <text x="728" y="401">7</text>
+    </g>
+  </g>
+</svg>

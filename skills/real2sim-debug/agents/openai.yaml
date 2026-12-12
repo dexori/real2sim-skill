@@ -1,0 +1,4 @@
+interface:
+  display_name: "Real2Sim Debug"
+  short_description: "定位机器人真仿偏差，检查场景、回放、抓取示教和策略改动"
+  default_prompt: "使用 $real2sim-debug 对比真机与仿真记录，定位首次偏离的阶段，给出有证据的最小修正和配对复测方案。"

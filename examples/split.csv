@@ -1,0 +1,6 @@
+episode_id,source_id,layout_id,task,arm,split
+a,source-1,L1,pick,left,train
+a-mirror,source-1,L1,pick,right,train
+b,source-2,L2,pick,left,train
+c,source-3,L2,pick,right,valid
+d,source-4,L3,pick,left,test

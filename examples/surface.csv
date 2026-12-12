@@ -1,0 +1,6 @@
+point_id,x_m,y_m,ref_z_m,visual_z_m,ray_z_m,contact_z_m
+center,0,0,0.70,0.70,0.70,0.708
+west,-0.3,0,0.70,0.701,0.701,0.709
+east,0.3,0,0.70,,0.699,0.707
+north,0,0.2,0.70,0.70,0.70,skip
+south,0,-0.2,0.70,,0.70,skip

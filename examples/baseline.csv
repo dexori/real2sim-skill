@@ -1,0 +1,7 @@
+task,arm,layout_id,seed,protocol,success,first_failure
+ring,left,L1,71,bench-v1,0,grasp
+ring,left,L2,72,bench-v1,1,
+ring,left,L3,73,bench-v1,0,reach
+cube,right,L4,74,bench-v1,0,place
+cube,right,L5,75,bench-v1,1,
+cube,right,L6,76,bench-v1,1,
